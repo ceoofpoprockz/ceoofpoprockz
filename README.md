@@ -3,6 +3,7 @@
 [atabook](https://popipsicle.atabook.org/)
 [strawpage](https://popipsiclewip.straw.page/)
 [guns.com](https://guns.lol/ceo_ofpoprockz)
+[color my tree!](https://colormytree.me/2026/01MAA1GH638R9EAYRWAXDQKB0F)
 
 the links here are to know more abt me!! 
 also, I really love satosugu and Suguru himself heh :)) I like Sukuna too though, he's a bad guy but he's tuff like cmon
