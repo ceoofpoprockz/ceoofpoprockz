@@ -1,10 +1,11 @@
-<img width="1024" height="1024" alt="suguru geto chibi character" src="https://github.com/user-attachments/assets/321c2550-a1d1-4117-9bca-ada8d4d014a6" />
+<img width="300" height="300" alt="suguru geto chibi character" src="https://github.com/user-attachments/assets/321c2550-a1d1-4117-9bca-ada8d4d014a6" /> <img width="300" height="300" alt="♡ ꒰ suguru geto — jujutsu kaisen ꒱ ♡__#suguru…" src="https://github.com/user-attachments/assets/439b2bed-726d-4ae0-af4f-91b5c361f88f" /> <img width="300" height="300" alt="♡♡(,,_﹏_,,)🤍__keywords_Cute black n pink pastel…" src="https://github.com/user-attachments/assets/365047fb-967f-4a6e-8eaf-41a3b90bcc28" />
+
+
 
 [atabook](https://popipsicle.atabook.org/)
 [strawpage](https://popipsiclewip.straw.page/)
 [guns.com](https://guns.lol/ceo_ofpoprockz)
-the links here are to know more abt me!!
-<img width="474" height="304" alt="satosugu wallpaper2" src="https://github.com/user-attachments/assets/cc54540f-fc68-4d7f-b37a-aa58d6013da4" />
+the links here are to know more abt me!! also, I really love satosugu and Suguru himself heh :)) I like Sukuna too though, he's a bad guy but he's tuff like cmon
+<img width="2000" height="800" alt="satosugu wallpaper" src="https://github.com/user-attachments/assets/f2a47961-7112-4522-a9cc-99e585c1c43f" />
 
-<img width="2048" height="2048" alt="satosugu wallpaper" src="https://github.com/user-attachments/assets/d5ca7c5e-bc84-48d7-855e-4e488df71b7a" />
-
+<img width="2000" height="800" alt="satosugu wallpaper2" src="https://github.com/user-attachments/assets/97abcf01-5be1-4557-ae31-ed6e7b3e9ef5" />
