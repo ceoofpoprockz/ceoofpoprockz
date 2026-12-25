@@ -1,4 +1,5 @@
-<img width="300" height="300" alt="suguru geto chibi character" src="https://github.com/user-attachments/assets/321c2550-a1d1-4117-9bca-ada8d4d014a6" /> <img width="300" height="300" alt="♡ ꒰ suguru geto — jujutsu kaisen ꒱ ♡__#suguru…" src="https://github.com/user-attachments/assets/439b2bed-726d-4ae0-af4f-91b5c361f88f" /> <img width="300" height="300" alt="Sukuna (2)" src="https://github.com/user-attachments/assets/99d4cf9d-006d-4878-bddf-23e39ad7c538" />
+<img width="200" height="200" alt="suguru geto chibi character" src="https://github.com/user-attachments/assets/321c2550-a1d1-4117-9bca-ada8d4d014a6" /> <img width="200" height="200" alt="♡ ꒰ suguru geto — jujutsu kaisen ꒱ ♡__#suguru…" src="https://github.com/user-attachments/assets/439b2bed-726d-4ae0-af4f-91b5c361f88f" /> <img width="200" height="200" alt="Sukuna (2)" src="https://github.com/user-attachments/assets/99d4cf9d-006d-4878-bddf-23e39ad7c538" />
+
 [atabook](https://popipsicle.atabook.org/)
 [strawpage](https://popipsiclewip.straw.page/)
 [guns.com](https://guns.lol/ceo_ofpoprockz)
