@@ -7,7 +7,7 @@
 [color my tree!](https://colormytree.me/2026/01MAA1GH638R9EAYRWAXDQKB0F)
 
 the links here are to know more abt me!! 
-also, I really love satosugu and Suguru himself heh :)) I like Sukuna too though, he's a bad guy but he's tuff like cmon
+also, I really love satosugu and Suguru himself heh :)) I like Sukuna and Yuji too though, they're tuff :>
 <img width="2000" height="800" alt="satosugu wallpaper" src="https://github.com/user-attachments/assets/f2a47961-7112-4522-a9cc-99e585c1c43f" />
 
 <img width="2000" height="800" alt="satosugu wallpaper2" src="https://github.com/user-attachments/assets/97abcf01-5be1-4557-ae31-ed6e7b3e9ef5" />
