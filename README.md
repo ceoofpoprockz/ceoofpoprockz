@@ -6,6 +6,7 @@
 [new strawpage!](https://popwip.straw.page)
 [guns.com](https://guns.lol/ceo_ofpoprockz)
 [color my tree!](https://colormytree.me/2026/01MAA1GH638R9EAYRWAXDQKB0F)
+[wall of text!](https://walloftext.co/popipsicles)
 
 the links here are to know more abt me!! 
 also, I really love satosugu <33
