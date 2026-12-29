@@ -3,7 +3,7 @@
 
 
 [atabook](https://popipsicle.atabook.org/)
-[strawpage](https://popipsiclewip.straw.page/)
+[new strawpage!](https://popwip.straw.page)
 [guns.com](https://guns.lol/ceo_ofpoprockz)
 [color my tree!](https://colormytree.me/2026/01MAA1GH638R9EAYRWAXDQKB0F)
 
