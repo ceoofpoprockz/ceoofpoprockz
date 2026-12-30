@@ -10,6 +10,7 @@
 
 the links here are to know more abt me!! 
 also, I really love satosugu <33
+the Denji and the Kenjaku of @pt-fandom 
 <img width="2000" height="800" alt="satosugu wallpaper" src="https://github.com/user-attachments/assets/f2a47961-7112-4522-a9cc-99e585c1c43f" />
 
 <img width="2000" height="800" alt="satosugu wallpaper2" src="https://github.com/user-attachments/assets/97abcf01-5be1-4557-ae31-ed6e7b3e9ef5" />
